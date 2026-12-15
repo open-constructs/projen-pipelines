@@ -195,7 +195,7 @@ describe('GitHubDriftDetectionWorkflow', () => {
 
     const snapshot = synthSnapshot(project);
     const workflowYml = snapshot['.github/workflows/drift-detection.yml'];
-    expect(workflowYml).toContain('pnpm/action-setup@v4');
+    expect(workflowYml).toContain('pnpm/action-setup@v6');
     expect(workflowYml).toMatchSnapshot();
   });
 
@@ -235,7 +235,7 @@ describe('GitHubDriftDetectionWorkflow', () => {
 
     const snapshot = synthSnapshot(pnpmProject);
     const workflowYml = snapshot['.github/workflows/drift-detection.yml'];
-    expect(workflowYml).toContain('pnpm/action-setup@v4');
+    expect(workflowYml).toContain('pnpm/action-setup@v6');
     expect(workflowYml).toMatchSnapshot();
   });
 
@@ -284,7 +284,7 @@ describe('GitHubDriftDetectionWorkflow', () => {
     // preInstallSteps should be included
     expect(workflowYml).toContain('corepack enable');
     // auto-detected pnpm setup should also be included
-    expect(workflowYml).toContain('pnpm/action-setup@v4');
+    expect(workflowYml).toContain('pnpm/action-setup@v6');
     expect(workflowYml).toMatchSnapshot();
   });
 });

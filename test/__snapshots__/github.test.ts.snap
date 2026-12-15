@@ -26,14 +26,14 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -62,7 +62,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_62fbdd49
@@ -77,7 +77,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: publishRole
           role-session-name: GitHubAction
@@ -86,7 +86,7 @@ jobs:
         run: npx projen publish:assets:my-dev
       - name: AWS Credentials
         id: aws_credentials_2
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: prodPublishRole
           role-session-name: GitHubAction
@@ -116,7 +116,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Download Artifact
         id: download_artifact
         uses: actions/download-artifact@v8
@@ -127,7 +127,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: devRole
           role-session-name: GitHubAction
@@ -255,7 +255,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - id: auto_c3b568fa
@@ -264,7 +264,7 @@ jobs:
         run: mv ./node_modules/@assembly/testapp cdk.out
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: prodRole
           role-session-name: GitHubAction
@@ -836,14 +836,14 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -872,7 +872,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_62fbdd49
@@ -887,7 +887,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: publishRole
           role-session-name: GitHubAction
@@ -923,14 +923,14 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -959,7 +959,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_62fbdd49
@@ -974,7 +974,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: publishRole
           role-session-name: GitHubAction
@@ -1010,14 +1010,14 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -1046,7 +1046,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_62fbdd49
@@ -1061,7 +1061,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: publishRole
           role-session-name: GitHubAction
@@ -1088,7 +1088,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Download Artifact
         id: download_artifact
         uses: actions/download-artifact@v8
@@ -1099,7 +1099,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-session-name: GitHubAction
           aws-region: eu-central-2
@@ -1170,12 +1170,12 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -1184,7 +1184,7 @@ jobs:
         run: npx projen build
       - name: AWS Credentials
         id: aws_credentials_2
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: deployRole
           role-session-name: GitHubAction
@@ -1193,7 +1193,7 @@ jobs:
         run: npx projen diff:independent1
       - name: AWS Credentials
         id: aws_credentials_3
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: deployRole
           role-session-name: GitHubAction
@@ -1321,14 +1321,14 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -1357,7 +1357,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_62fbdd49
@@ -1372,7 +1372,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: publishRole
           role-session-name: GitHubAction
@@ -1398,7 +1398,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Download Artifact
         id: download_artifact
         uses: actions/download-artifact@v8
@@ -1409,7 +1409,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: deployRole1
           role-session-name: GitHubAction
@@ -1471,7 +1471,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Download Artifact
         id: download_artifact
         uses: actions/download-artifact@v8
@@ -1482,7 +1482,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: deployRole2
           role-session-name: GitHubAction
@@ -1612,14 +1612,14 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -1648,7 +1648,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_62fbdd49
@@ -1663,7 +1663,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: publishRole
           role-session-name: GitHubAction
@@ -1694,7 +1694,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Download Artifact
         id: download_artifact
         uses: actions/download-artifact@v8
@@ -1705,7 +1705,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: devRole
           role-session-name: GitHubAction
@@ -1765,7 +1765,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Download Artifact
         id: download_artifact
         uses: actions/download-artifact@v8
@@ -1776,7 +1776,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: independentRole
           role-session-name: GitHubAction
@@ -1850,7 +1850,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - id: auto_c3b568fa
@@ -1859,7 +1859,7 @@ jobs:
         run: mv ./node_modules/@assembly/testapp cdk.out
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: prodRole
           role-session-name: GitHubAction
@@ -1928,14 +1928,14 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -1964,7 +1964,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_62fbdd49
@@ -1979,7 +1979,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: publishRole
           role-session-name: GitHubAction
@@ -2009,7 +2009,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Download Artifact
         id: download_artifact
         uses: actions/download-artifact@v8
@@ -2020,7 +2020,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: devRole
           role-session-name: GitHubAction
@@ -2097,12 +2097,12 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -2111,7 +2111,7 @@ jobs:
         run: npx projen build
       - name: AWS Credentials
         id: aws_credentials_2
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-session-name: GitHubAction
           aws-region: us-east-1
@@ -2185,12 +2185,12 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -2199,7 +2199,7 @@ jobs:
         run: npx projen build
       - name: AWS Credentials
         id: aws_credentials_2
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-session-name: GitHubAction
           aws-region: us-east-1
@@ -2238,7 +2238,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - id: auto_c3b568fa
@@ -2247,7 +2247,7 @@ jobs:
         run: mv ./node_modules/@assembly/testapp cdk.out
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: prodRole
           role-session-name: GitHubAction
@@ -2316,12 +2316,12 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -2330,7 +2330,7 @@ jobs:
         run: npx projen build
       - name: AWS Credentials
         id: aws_credentials_2
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-session-name: GitHubAction
           aws-region: eu-central-1
@@ -2338,7 +2338,7 @@ jobs:
         run: npx projen diff:sandbox
       - name: AWS Credentials
         id: aws_credentials_3
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-session-name: GitHubAction
           aws-region: eu-central-1
@@ -2414,12 +2414,12 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -2428,7 +2428,7 @@ jobs:
         run: npx projen build
       - name: AWS Credentials
         id: aws_credentials_2
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: featureRole
           role-session-name: GitHubAction
@@ -2503,12 +2503,12 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -2517,7 +2517,7 @@ jobs:
         run: npx projen build
       - name: AWS Credentials
         id: aws_credentials_2
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: featureRole
           role-session-name: GitHubAction
@@ -2925,14 +2925,14 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -2961,7 +2961,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_62fbdd49
@@ -2976,7 +2976,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: publishRole
           role-session-name: GitHubAction
@@ -3003,7 +3003,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Download Artifact
         id: download_artifact
         uses: actions/download-artifact@v8
@@ -3014,7 +3014,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-session-name: GitHubAction
           aws-region: eu-central-1
@@ -3085,12 +3085,12 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -3099,7 +3099,7 @@ jobs:
         run: npx projen build
       - name: AWS Credentials
         id: aws_credentials_2
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: deployRole
           role-session-name: GitHubAction
@@ -3108,7 +3108,7 @@ jobs:
         run: npx projen diff:independent1
       - name: AWS Credentials
         id: aws_credentials_3
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: deployRole
           role-session-name: GitHubAction
@@ -3179,14 +3179,14 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - name: Assume Jump Role
         id: assume_jump_role
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthJumpRole
           role-session-name: GitHubAction
@@ -3194,7 +3194,7 @@ jobs:
           role-skip-session-tagging: true
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -3225,7 +3225,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_62fbdd49
@@ -3240,7 +3240,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: Assume Jump Role
         id: assume_jump_role
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: publishJumpRole
           role-session-name: GitHubAction
@@ -3248,7 +3248,7 @@ jobs:
           role-skip-session-tagging: true
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: publishRole
           role-session-name: GitHubAction
@@ -3276,7 +3276,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Download Artifact
         id: download_artifact
         uses: actions/download-artifact@v8
@@ -3287,7 +3287,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: Assume Jump Role
         id: assume_jump_role
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: devJumpRole
           role-session-name: GitHubAction
@@ -3295,7 +3295,7 @@ jobs:
           role-skip-session-tagging: true
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: devRole
           role-session-name: GitHubAction
@@ -3358,7 +3358,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Download Artifact
         id: download_artifact
         uses: actions/download-artifact@v8
@@ -3369,7 +3369,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: Assume Jump Role
         id: assume_jump_role
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: prodJumpRole
           role-session-name: GitHubAction
@@ -3377,7 +3377,7 @@ jobs:
           role-skip-session-tagging: true
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: prodRole
           role-session-name: GitHubAction
@@ -4308,7 +4308,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_d422cd7a
@@ -4317,7 +4317,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -4347,7 +4347,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_62fbdd49
@@ -4364,7 +4364,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: publishRole
           role-session-name: GitHubAction
@@ -4409,7 +4409,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - id: auto_d422cd7a
         run: echo "GITHUB_TOKEN=\${{ secrets.GITHUB_TOKEN }}" >> $GITHUB_ENV
       - id: auto_478e0edb
@@ -4420,7 +4420,7 @@ jobs:
         run: mv ./node_modules/@assembly/testapp cdk.out
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-session-name: GitHubAction
           aws-region: eu-central-1
@@ -4491,14 +4491,14 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -4530,7 +4530,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_62fbdd49
@@ -4545,7 +4545,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: publishRole
           role-session-name: GitHubAction
@@ -4574,7 +4574,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Download Artifact
         id: download_artifact
         uses: actions/download-artifact@v8
@@ -4585,7 +4585,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: devRole
           role-session-name: GitHubAction
@@ -4649,7 +4649,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Download Artifact
         id: download_artifact
         uses: actions/download-artifact@v8
@@ -4660,7 +4660,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: prodRole
           role-session-name: GitHubAction
@@ -4732,14 +4732,14 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -4773,7 +4773,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_62fbdd49
@@ -4788,7 +4788,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: publishRole
           role-session-name: GitHubAction
@@ -4817,7 +4817,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Download Artifact
         id: download_artifact
         uses: actions/download-artifact@v8
@@ -4828,7 +4828,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: devRole
           role-session-name: GitHubAction
@@ -4897,14 +4897,14 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -4933,7 +4933,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_62fbdd49
@@ -4948,7 +4948,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: publishRole
           role-session-name: GitHubAction
@@ -4974,7 +4974,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Download Artifact
         id: download_artifact
         uses: actions/download-artifact@v8
@@ -4985,7 +4985,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: devRole
           role-session-name: GitHubAction
@@ -5390,14 +5390,14 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -5426,7 +5426,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_62fbdd49
@@ -5441,7 +5441,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: publishRole
           role-session-name: GitHubAction
@@ -5467,7 +5467,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Download Artifact
         id: download_artifact
         uses: actions/download-artifact@v8
@@ -5478,7 +5478,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: devRole
           role-session-name: GitHubAction
@@ -5549,7 +5549,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_478e0edb
@@ -5578,7 +5578,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_62fbdd49
@@ -5593,7 +5593,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: defaultRole
           role-session-name: GitHubAction
@@ -5619,7 +5619,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Download Artifact
         id: download_artifact
         uses: actions/download-artifact@v8
@@ -5630,7 +5630,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: defaultRole
           role-session-name: GitHubAction
@@ -5710,14 +5710,14 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - id: auto_6f3f6e71
         run: npx projen build
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: defaultRole
           role-session-name: GitHubAction
@@ -5795,14 +5795,14 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - id: auto_6f3f6e71
         run: npx projen build
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: defaultRole
           role-session-name: GitHubAction
@@ -5838,19 +5838,19 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - name: Setup pnpm
         id: setup_pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
         with:
           version: "9"
       - id: auto_8a5a23ad
         run: pnpm i --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -5879,7 +5879,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_62fbdd49
@@ -5892,14 +5892,14 @@ jobs:
           path: cdk.out/
       - name: Setup pnpm
         id: setup_pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
         with:
           version: "9"
       - id: auto_8a5a23ad
         run: pnpm i --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: publishRole
           role-session-name: GitHubAction
@@ -5925,7 +5925,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Download Artifact
         id: download_artifact
         uses: actions/download-artifact@v8
@@ -5934,14 +5934,14 @@ jobs:
           path: cdk.out/
       - name: Setup pnpm
         id: setup_pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
         with:
           version: "9"
       - id: auto_8a5a23ad
         run: pnpm i --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: devRole
           role-session-name: GitHubAction
@@ -6013,7 +6013,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_8230baac
@@ -6022,7 +6022,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -6052,7 +6052,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_62fbdd49
@@ -6069,7 +6069,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: publishRole
           role-session-name: GitHubAction
@@ -6096,7 +6096,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Download Artifact
         id: download_artifact
         uses: actions/download-artifact@v8
@@ -6109,7 +6109,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-session-name: GitHubAction
           aws-region: eu-central-1
@@ -6177,14 +6177,14 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -6214,7 +6214,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_62fbdd49
@@ -6229,7 +6229,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: devPublishRole
           role-session-name: GitHubAction
@@ -6253,7 +6253,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_62fbdd49
@@ -6268,7 +6268,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: prodPublishRole
           role-session-name: GitHubAction
@@ -6294,7 +6294,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Download Artifact
         id: download_artifact
         uses: actions/download-artifact@v8
@@ -6305,7 +6305,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: devRole
           role-session-name: GitHubAction
@@ -6366,7 +6366,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Download Artifact
         id: download_artifact
         uses: actions/download-artifact@v8
@@ -6377,7 +6377,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: prodRole
           role-session-name: GitHubAction
@@ -7296,14 +7296,14 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_478e0edb
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: synthRole
           role-session-name: GitHubAction
@@ -7332,7 +7332,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: auto_62fbdd49
@@ -7347,7 +7347,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: publishRole
           role-session-name: GitHubAction
@@ -7373,7 +7373,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Download Artifact
         id: download_artifact
         uses: actions/download-artifact@v8
@@ -7384,7 +7384,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: devRole
           role-session-name: GitHubAction
@@ -7445,7 +7445,7 @@ jobs:
           package-manager-cache: false
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Download Artifact
         id: download_artifact
         uses: actions/download-artifact@v8
@@ -7456,7 +7456,7 @@ jobs:
         run: yarn install --check-files --frozen-lockfile
       - name: AWS Credentials
         id: aws_credentials
-        uses: aws-actions/configure-aws-credentials@v5
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: prodRole
           role-session-name: GitHubAction

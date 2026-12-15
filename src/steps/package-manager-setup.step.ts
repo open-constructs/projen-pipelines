@@ -31,7 +31,7 @@ export class PnpmSetupStep extends PipelineStep {
       needs: [],
       steps: [{
         name: 'Setup pnpm',
-        uses: 'pnpm/action-setup@v4',
+        uses: 'pnpm/action-setup@v6',
         with: {
           version: this.options.version ?? '9',
         },
