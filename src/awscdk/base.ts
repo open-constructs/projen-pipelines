@@ -1,4 +1,4 @@
-import * as path from 'path';
+import * as path from 'node:path';
 import { Component, TextFile, awscdk } from 'projen';
 import { PROJEN_MARKER } from 'projen/lib/common';
 import { NodePackageManager } from 'projen/lib/javascript';
@@ -240,6 +240,16 @@ export interface CDKPipelineOptions {
    * Versioning configuration
    */
   readonly versioning?: VersioningConfig;
+
+  /**
+   * The number of asset uploads the `cdk publish-assets` subcommand runs in
+   * parallel per stage. Passed through as `--concurrency`. Higher values speed
+   * up publishing for stacks with many assets at the cost of more concurrent
+   * uploads.
+   *
+   * @default - the CLI default (4)
+   */
+  readonly assetPublishingConcurrency?: number;
 }
 
 /**
@@ -273,7 +283,6 @@ export abstract class CDKPipeline extends Component {
     // Add development dependencies
     this.app.addDevDeps(
       'commit-and-tag-version',
-      'cdk-assets',
     );
     // this.app.addDeps(
     // );
@@ -636,10 +645,13 @@ ${appCode}
       sep = '';
     }
     // Task to publish the CDK assets to all accounts
+    const concurrencyFlag = this.baseOptions.assetPublishingConcurrency !== undefined
+      ? ` --concurrency ${this.baseOptions.assetPublishingConcurrency}`
+      : '';
     for (const stage of stages) {
       this.project.addTask(`publish:assets:${stage.name}`, {
         steps: [{
-          exec: `npx cdk-assets -p ${this.app.cdkConfig.cdkout}/${this.stackPrefix}${sep}${stage.name}.assets.json publish`,
+          exec: `npx cdk publish-assets -a ${this.app.cdkConfig.cdkout} ${this.stackPrefix}${sep}${stage.name} --unstable=publish-assets${concurrencyFlag}`,
         }],
       });
     }
@@ -854,7 +866,7 @@ ${appCode}
 
     imports.push("import { CfnOutput } from 'aws-cdk-lib';");
     imports.push("import { StringParameter } from 'aws-cdk-lib/aws-ssm';");
-    imports.push("import * as fs from 'fs';");
+    imports.push("import * as fs from 'node:fs';");
 
     return imports.join('\n');
   }
@@ -884,7 +896,7 @@ export interface VersionInfo {
  */
 export function loadVersionInfo(): VersionInfo {
   try {
-    return JSON.parse(fs.readFileSync('~version.json', 'utf8'));
+    return JSON.parse(fs.readFileSync('.version.tmp.json', 'utf8'));
   } catch (error) {
     console.warn('Could not load version info, using fallback');
     return {
