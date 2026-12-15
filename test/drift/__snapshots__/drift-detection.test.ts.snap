@@ -624,12 +624,12 @@ jobs:
         uses: actions/checkout@v7
       - name: Setup Node.js
         id: setup_node_js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: "22"
       - name: Setup pnpm
         id: setup_pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
         with:
           version: "9"
       - name: Install dependencies
@@ -739,7 +739,7 @@ jobs:
         uses: actions/checkout@v7
       - name: Setup Node.js
         id: setup_node_js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: "22"
       - name: Enable corepack
@@ -854,7 +854,7 @@ jobs:
         uses: actions/checkout@v7
       - name: Setup Node.js
         id: setup_node_js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: "22"
       - name: Install dependencies
@@ -893,7 +893,7 @@ jobs:
         uses: actions/checkout@v7
       - name: Setup Node.js
         id: setup_node_js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: "22"
       - name: Install dependencies
@@ -1012,7 +1012,7 @@ jobs:
         uses: actions/checkout@v7
       - name: Setup Node.js
         id: setup_node_js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: "22"
       - name: Enable corepack
@@ -1020,7 +1020,7 @@ jobs:
         run: corepack enable
       - name: Setup pnpm
         id: setup_pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
         with:
           version: "9"
       - name: Install dependencies
@@ -1130,7 +1130,7 @@ jobs:
         uses: actions/checkout@v7
       - name: Setup Node.js
         id: setup_node_js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: "22"
       - name: Enable corepack
@@ -1245,7 +1245,7 @@ jobs:
         uses: actions/checkout@v7
       - name: Setup Node.js
         id: setup_node_js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: "22"
       - name: Install dependencies
@@ -1356,12 +1356,12 @@ jobs:
         uses: actions/checkout@v7
       - name: Setup Node.js
         id: setup_node_js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: "22"
       - name: Setup pnpm
         id: setup_pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
         with:
           version: "9"
       - name: Install dependencies
@@ -1479,7 +1479,7 @@ jobs:
         uses: actions/checkout@v7
       - name: Setup Node.js
         id: setup_node_js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: "22"
       - name: Install dependencies
@@ -1596,7 +1596,7 @@ jobs:
         uses: actions/checkout@v7
       - name: Setup Node.js
         id: setup_node_js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: "22"
       - name: Install dependencies
@@ -1706,7 +1706,7 @@ jobs:
         uses: actions/checkout@v7
       - name: Setup Node.js
         id: setup_node_js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: "22"
       - name: Install dependencies

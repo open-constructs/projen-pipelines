@@ -5843,7 +5843,7 @@ jobs:
           fetch-depth: 0
       - name: Setup pnpm
         id: setup_pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
         with:
           version: "9"
       - id: auto_8a5a23ad
@@ -5892,7 +5892,7 @@ jobs:
           path: cdk.out/
       - name: Setup pnpm
         id: setup_pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
         with:
           version: "9"
       - id: auto_8a5a23ad
@@ -5934,7 +5934,7 @@ jobs:
           path: cdk.out/
       - name: Setup pnpm
         id: setup_pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
         with:
           version: "9"
       - id: auto_8a5a23ad

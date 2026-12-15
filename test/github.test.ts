@@ -851,11 +851,11 @@ test('Github snapshot with pnpm package manager', () => {
   expect(deployYml).toMatchSnapshot();
 
   // Verify pnpm setup step is present
-  expect(deployYml).toContain('pnpm/action-setup@v4');
+  expect(deployYml).toContain('pnpm/action-setup@v6');
   expect(deployYml).toContain('Setup pnpm');
 
   // Verify pnpm setup appears in all jobs (synth, assetUpload, deploy)
-  const pnpmSetupCount = (deployYml.match(/pnpm\/action-setup@v4/g) || []).length;
+  const pnpmSetupCount = (deployYml.match(/pnpm\/action-setup@v6/g) || []).length;
   expect(pnpmSetupCount).toBe(3);
 });
 

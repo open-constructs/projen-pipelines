@@ -68,7 +68,7 @@ export class GitHubDriftDetectionWorkflow extends DriftDetectionWorkflow {
           },
           {
             name: 'Setup Node.js',
-            uses: 'actions/setup-node@v6',
+            uses: 'actions/setup-node@v7',
             with: {
               'node-version': '22',
             },
