@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`Bash snapshot 1`] = `
 {
@@ -759,17 +759,13 @@ exports[`Bash snapshot with versioning enabled 4`] = `
       "description": "hard resets to HEAD of origin and cleans the local repo",
       "env": {
         "BRANCH": "$(git branch --show-current)",
+        "HEAD_COMMIT": "$(git rev-parse --short HEAD)",
       },
       "name": "clobber",
       "steps": [
         {
-          "execArgs": [
-            "git",
-            "checkout",
-            "-b",
-            "scratch",
-          ],
-          "name": "save current HEAD in "scratch" branch",
+          "exec": "git checkout -B "scratch-$HEAD_COMMIT"",
+          "name": "save current HEAD in a "scratch-<commit>" branch",
         },
         {
           "exec": "git checkout "$BRANCH"",
@@ -795,7 +791,7 @@ exports[`Bash snapshot with versioning enabled 4`] = `
           "name": "clean all untracked files",
         },
         {
-          "say": "ready to rock! (unpushed commits are under the "scratch" branch)",
+          "say": "ready to rock! (unpushed commits are under a "scratch-<commit>" branch)",
         },
       ],
     },
@@ -1044,7 +1040,7 @@ exports[`Bash snapshot with versioning enabled 4`] = `
         {
           "execArgs": [
             "npx",
-            "npm-check-updates@20",
+            "npm-check-updates@22",
             "--upgrade",
             "--target=minor",
             "--peer",

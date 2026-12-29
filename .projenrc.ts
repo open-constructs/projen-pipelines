@@ -28,7 +28,7 @@ const project = new cdk.JsiiProject({
     'commit-and-tag-version',
   ],
   peerDeps: [
-    'projen@>=0.104.5 <1.0.0',
+    'projen@>=0.105.46 <1.0.0',
     'constructs@^10.5.1',
   ],
   autoApproveUpgrades: true,
@@ -37,6 +37,8 @@ const project = new cdk.JsiiProject({
   githubOptions: {
     projenCredentials: github.GithubCredentials.fromApp(),
     pullRequestLintOptions: {
+      // GitHub blocks pull_request_target in public repos by default
+      trigger: github.PullRequestLintTrigger.PULL_REQUEST,
       semanticTitleOptions: {
         types: ['feat', 'fix', 'chore', 'ci', 'docs', 'style', 'refactor', 'test', 'revert', 'Revert'],
       },
@@ -48,6 +50,8 @@ const project = new cdk.JsiiProject({
     'cdk',
     'projen',
   ],
+  // projen 0.105 depends on the ESM-only dax package
+  jestOptions: { jestVersion: '^30', experimentalVmModules: true },
   bin: {
     'pipelines-release': 'lib/release.js',
     'detect-drift': 'lib/drift/detect-drift.js',
