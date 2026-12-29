@@ -42,7 +42,7 @@
   "devDependencies": {
     "@stylistic/eslint-plugin": "^2",
     "@types/fs-extra": "^11.0.4",
-    "@types/jest": "^27.5.2",
+    "@types/jest": "^30",
     "@types/node": "^18",
     "@typescript-eslint/eslint-plugin": "^8",
     "@typescript-eslint/parser": "^8",
@@ -51,21 +51,21 @@
     "eslint-import-resolver-typescript": "^3.10.1",
     "eslint-plugin-import": "^2.32.0",
     "fs-extra": "^11.4.1",
-    "jest": "^29.7.0",
+    "jest": "^30",
     "jest-junit": "^17",
     "jsii": "~5.9",
-    "jsii-diff": "^1.141.0",
+    "jsii-diff": "^1.501.0",
     "jsii-docgen": "^10.5.0",
-    "jsii-pacmak": "^1.141.0",
+    "jsii-pacmak": "^1.145.0",
     "jsii-rosetta": "~5.9",
-    "projen": "0.104.5",
-    "ts-jest": "^29.4.15",
+    "projen": "0.105.46",
+    "ts-jest": "^29",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
   },
   "peerDependencies": {
     "constructs": "^10.5.1",
-    "projen": ">=0.104.5 <1.0.0"
+    "projen": ">=0.105.46 <1.0.0"
   },
   "dependencies": {
     "commit-and-tag-version": "^12.7.3"

@@ -11,11 +11,11 @@ describe('getBroadestPermission', () => {
   });
 
   it('should throw an error if no permissions are provided', () => {
-    expect(() => getBroadestPermission()).toThrowError();
+    expect(() => getBroadestPermission()).toThrow();
   });
 
   it('should throw an error if an invalid permission is provided', () => {
-    expect(() => getBroadestPermission(JobPermission.READ, JobPermission.WRITE, 'invalid' as JobPermission)).toThrowError();
+    expect(() => getBroadestPermission(JobPermission.READ, JobPermission.WRITE, 'invalid' as JobPermission)).toThrow();
   });
 });
 

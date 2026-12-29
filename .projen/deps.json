@@ -11,6 +11,7 @@
     },
     {
       "name": "@types/jest",
+      "version": "^30",
       "type": "build"
     },
     {
@@ -50,12 +51,13 @@
       "type": "build"
     },
     {
-      "name": "jest",
+      "name": "jest-junit",
+      "version": "^17",
       "type": "build"
     },
     {
-      "name": "jest-junit",
-      "version": "^17",
+      "name": "jest",
+      "version": "^30",
       "type": "build"
     },
     {
@@ -87,6 +89,7 @@
     },
     {
       "name": "ts-jest",
+      "version": "^29",
       "type": "build"
     },
     {
@@ -108,7 +111,7 @@
     },
     {
       "name": "projen",
-      "version": ">=0.104.5 <1.0.0",
+      "version": ">=0.105.46 <1.0.0",
       "type": "peer"
     },
     {

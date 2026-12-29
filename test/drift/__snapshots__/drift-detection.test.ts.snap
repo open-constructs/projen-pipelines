@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`BashDriftDetectionWorkflow should auto-detect pnpm and include pnpm install for NodeProject with pnpm 1`] = `
 "#!/bin/bash
