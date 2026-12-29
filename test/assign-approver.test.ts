@@ -106,4 +106,44 @@ describe('GitHubAssignApprover', () => {
 
     expect(workflow).toContain('runs-on:\n      - self-hosted\n      - linux');
   });
+
+  test('assigns PRs opened by bots to the bot assignees', () => {
+    const app = new AwsCdkTypeScriptApp({
+      cdkVersion: '2.102.0',
+      defaultReleaseBranch: 'main',
+      name: 'test-project',
+    });
+
+    new GitHubAssignApprover(app, {
+      approverMapping: [],
+      defaultApprovers: ['admin'],
+      botAssignees: ['user1', 'user2'],
+      runnerTags: ['self-hosted'],
+    });
+
+    const snapshot = synthSnapshot(app);
+    const workflow = snapshot['.github/workflows/assign-approver.yml'];
+
+    expect(workflow).toMatchSnapshot();
+    expect(workflow).toContain("if: github.event.pull_request.user.type == 'Bot'");
+    expect(workflow).toContain("assignees: ['user1', 'user2']");
+  });
+
+  test.each([undefined, []])('does not assign PRs without bot assignees (%p)', (botAssignees) => {
+    const app = new AwsCdkTypeScriptApp({
+      cdkVersion: '2.102.0',
+      defaultReleaseBranch: 'main',
+      name: 'test-project',
+    });
+
+    new GitHubAssignApprover(app, {
+      approverMapping: [],
+      defaultApprovers: ['admin'],
+      botAssignees,
+    });
+
+    const snapshot = synthSnapshot(app);
+
+    expect(snapshot['.github/workflows/assign-approver.yml']).not.toContain('assign-bot-pr');
+  });
 });

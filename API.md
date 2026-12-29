@@ -2926,6 +2926,7 @@ const assignApproverOptions: AssignApproverOptions = { ... }
 | --- | --- | --- |
 | <code><a href="#projen-pipelines.AssignApproverOptions.property.approverMapping">approverMapping</a></code> | <code><a href="#projen-pipelines.ApproverMapping">ApproverMapping</a>[]</code> | The mapping of authors to approvers. |
 | <code><a href="#projen-pipelines.AssignApproverOptions.property.defaultApprovers">defaultApprovers</a></code> | <code>string[]</code> | The GitHub token to use for the API calls. |
+| <code><a href="#projen-pipelines.AssignApproverOptions.property.botAssignees">botAssignees</a></code> | <code>string[]</code> | The usernames to assign to PRs opened by bots. |
 
 ---
 
@@ -2950,6 +2951,21 @@ public readonly defaultApprovers: string[];
 - *Type:* string[]
 
 The GitHub token to use for the API calls.
+
+---
+
+##### `botAssignees`<sup>Optional</sup> <a name="botAssignees" id="projen-pipelines.AssignApproverOptions.property.botAssignees"></a>
+
+```typescript
+public readonly botAssignees: string[];
+```
+
+- *Type:* string[]
+- *Default:* PRs opened by bots are not assigned
+
+The usernames to assign to PRs opened by bots.
+
+PRs opened by humans are never assigned.
 
 ---
 
@@ -4916,6 +4932,7 @@ const gitHubAssignApproverOptions: GitHubAssignApproverOptions = { ... }
 | --- | --- | --- |
 | <code><a href="#projen-pipelines.GitHubAssignApproverOptions.property.approverMapping">approverMapping</a></code> | <code><a href="#projen-pipelines.ApproverMapping">ApproverMapping</a>[]</code> | The mapping of authors to approvers. |
 | <code><a href="#projen-pipelines.GitHubAssignApproverOptions.property.defaultApprovers">defaultApprovers</a></code> | <code>string[]</code> | The GitHub token to use for the API calls. |
+| <code><a href="#projen-pipelines.GitHubAssignApproverOptions.property.botAssignees">botAssignees</a></code> | <code>string[]</code> | The usernames to assign to PRs opened by bots. |
 | <code><a href="#projen-pipelines.GitHubAssignApproverOptions.property.runnerTags">runnerTags</a></code> | <code>string[]</code> | runner tags to use to select runners. |
 
 ---
@@ -4941,6 +4958,21 @@ public readonly defaultApprovers: string[];
 - *Type:* string[]
 
 The GitHub token to use for the API calls.
+
+---
+
+##### `botAssignees`<sup>Optional</sup> <a name="botAssignees" id="projen-pipelines.GitHubAssignApproverOptions.property.botAssignees"></a>
+
+```typescript
+public readonly botAssignees: string[];
+```
+
+- *Type:* string[]
+- *Default:* PRs opened by bots are not assigned
+
+The usernames to assign to PRs opened by bots.
+
+PRs opened by humans are never assigned.
 
 ---
 

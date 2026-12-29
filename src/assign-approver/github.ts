@@ -59,6 +59,33 @@ export class GitHubAssignApprover extends AssignApprover {
         },
       ],
     });
+
+    const botAssignees = this.baseOptions.botAssignees ?? [];
+    if (botAssignees.length > 0) {
+      this.workflow.addJob('assign-bot-pr', {
+        if: "github.event.pull_request.user.type == 'Bot'",
+        runsOn: runnerTags,
+        permissions: this.renderPermissions(),
+        steps: [
+          {
+            name: 'Assign PR opened by bot',
+            uses: 'actions/github-script@v9',
+            with: {
+              script: this.generateBotAssigneesScript(botAssignees),
+            },
+          },
+        ],
+      });
+    }
+  }
+
+  protected generateBotAssigneesScript(botAssignees: string[]): string {
+    return `await github.rest.issues.addAssignees({
+  owner: context.repo.owner,
+  repo: context.repo.repo,
+  issue_number: context.issue.number,
+  assignees: [${botAssignees.map(a => `'${a}'`).join(', ')}]
+});`;
   }
 
   protected generateApproverMappingScript(): string {

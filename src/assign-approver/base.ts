@@ -19,6 +19,13 @@ export interface AssignApproverOptions {
    */
   readonly defaultApprovers: string[];
 
+  /**
+   * The usernames to assign to PRs opened by bots. PRs opened by humans are never assigned.
+   *
+   * @default - PRs opened by bots are not assigned
+   */
+  readonly botAssignees?: string[];
+
 }
 
 export abstract class AssignApprover extends Component {
